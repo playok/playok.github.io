@@ -1,5 +1,5 @@
 {
-  "active_days": 1111,
+  "active_days": 1112,
   "best_day": 137,
   "best_day_date": "2026-11-04",
   "by_year": {
@@ -19,14 +19,14 @@
     "2023": 620,
     "2024": 636,
     "2025": 450,
-    "2026": 6289
+    "2026": 6299
   },
-  "current_combo": 11,
+  "current_combo": 12,
   "max_combo": 38,
-  "total": 9080,
-  "updated": "2026-12-03",
+  "total": 9090,
+  "updated": "2026-12-04",
   "year": 2026,
-  "year_active_days": 287,
-  "year_days_elapsed": 337,
-  "year_total": 6289
+  "year_active_days": 288,
+  "year_days_elapsed": 338,
+  "year_total": 6299
 }
